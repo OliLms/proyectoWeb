@@ -1,0 +1,40 @@
+
+
+<productos>
+  <producto>
+    <id>1</id>
+    <nombre>Airpods 4</nombre>
+    <precio>800</precio>
+    <descripcion>Audifonos inalambricos airpods de 4ta generacion.</descripcion>
+    <imagen>airpods.jpg</imagen>
+  </producto>
+  <producto>
+    <id>2</id>
+    <nombre>Funda Roja</nombre>
+    <precio>180</precio>
+    <descripcion>Funda protectora para iphone 15.</descripcion>
+    <imagen>funda.jpg</imagen>
+  </producto>
+  <producto>
+    <id>3</id>
+    <nombre>Caja de audifonos</nombre>
+    <precio>250</precio>
+    <descripcion>Caja de audifonos inalambricos.</descripcion>
+    <imagen>caja_audifonos.jpg</imagen>
+  </producto>
+  <producto>
+    <id>4</id>
+    <nombre>Mica de privacidad</nombre>
+    <precio>100</precio>
+    <descripcion>Mica de privacidad para proteger la pantalla.</descripcion>
+    <imagen>mica_privacidad.jpg</imagen>
+  </producto>
+  <producto>
+    <id>5</id>
+    <nombre>Power Bank</nombre>
+    <precio>650</precio>
+    <descripcion>Ideal para cargar dispositivos móviles sobre la marcha.</descripcion>
+    <imagen>power_bank.jpg</imagen>
+  </producto>
+</productos>
+

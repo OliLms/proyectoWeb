@@ -1,0 +1,10 @@
+
+
+@for (producto of productos; track $index) {
+  <div class="producto">
+    <img [src]="'/assets/img/' + producto.imagen" alt="{{ producto.nombre }}" width="150">
+    <h3>{{ producto.nombre }}</h3>
+    <p>{{ producto.descripcion }}</p>
+    <strong>${{ producto.precio }}</strong>
+  </div>
+}
